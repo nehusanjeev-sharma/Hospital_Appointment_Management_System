@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" modified="2026-06-17T00:00:00.000Z" agent="ChatGPT" version="24.7.17">
+  <diagram id="hospital-to-be" name="Page-1">
+    <mxGraphModel dx="1200" dy="1800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="1800" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+
+        <mxCell id="title" value="07_TO_BE_Flowchart" style="text;html=1;align=center;verticalAlign=middle;fontSize=28;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="300" y="20" width="570" height="40" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="subtitle" value="Hospital Appointment Management System - Future (TO-BE) Process" style="text;html=1;align=center;verticalAlign=middle;fontSize=18;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="210" y="70" width="750" height="35" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="start" value="Start" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#d5e8d4;strokeColor=#2b5dab;fontSize=18;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="480" y="130" width="210" height="70" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="login" value="Patient Registers / Logs In" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#2b5dab;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="410" y="240" width="350" height="70" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="doctor" value="Patient Selects Doctor" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#2b5dab;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="410" y="350" width="350" height="70" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="showSlots" value="System Shows Available Slots" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#2b5dab;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="410" y="460" width="350" height="70" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="selectSlot" value="Patient Selects Date and Time" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#2b5dab;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="410" y="570" width="350" height="70" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="decision" value="Slot&lt;br&gt;Available?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#2b5dab;fontSize=18;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="475" y="700" width="220" height="140" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="another" value="Select Another Slot" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#2b5dab;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="800" y="735" width="250" height="70" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="confirm" value="System Confirms Appointment" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#2b5dab;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="410" y="900" width="350" height="70" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="idgen" value="Appointment ID Generated" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#2b5dab;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="410" y="1010" width="350" height="70" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="notify" value="Confirmation Sent to Patient" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#2b5dab;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="410" y="1120" width="350" height="70" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="visit" value="Patient Visits Hospital" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#2b5dab;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="410" y="1230" width="350" height="70" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="consult" value="Doctor Consultation" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#2b5dab;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="410" y="1340" width="350" height="70" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="billing" value="Billing Completed" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#2b5dab;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="410" y="1450" width="350" height="70" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="status" value="Appointment Status Updated" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#2b5dab;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="410" y="1560" width="350" height="70" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="end" value="End" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#d5e8d4;strokeColor=#2b5dab;fontSize=18;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="480" y="1680" width="210" height="70" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="e1" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="start" target="login"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e2" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="login" target="doctor"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e3" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="doctor" target="showSlots"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e4" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="showSlots" target="selectSlot"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e5" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="selectSlot" target="decision"><mxGeometry relative="1" as="geometry"/></mxCell>
+
+        <mxCell id="e6" value="No" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;fontSize=14;" edge="1" parent="1" source="decision" target="another"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e7" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="another" target="showSlots">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="925" y="660"/>
+              <mxPoint x="925" y="495"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+
+        <mxCell id="e8" value="Yes" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;fontSize=14;" edge="1" parent="1" source="decision" target="confirm"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e9" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="confirm" target="idgen"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e10" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="idgen" target="notify"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e11" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="notify" target="visit"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e12" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="visit" target="consult"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e13" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="consult" target="billing"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e14" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="billing" target="status"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e15" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="status" target="end"><mxGeometry relative="1" as="geometry"/></mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
